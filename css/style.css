@@ -1,0 +1,199 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    color: #222222;
+    background-color: #f2f2f2;
+}
+
+header, footer {
+    background-color: black;
+    color: white;
+    padding: 16px;
+}
+
+/* Barre de navigation */
+.navbar-portfolio {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 10px 20px;
+}
+
+.navbar-nav {
+    display: flex;
+    flex-direction: row;
+    margin-left: auto;
+    gap: 15px;
+}
+
+#theme {
+    margin-left: 15px;
+}
+
+/* Contenu principal */
+main.container {
+    max-width: 960px;
+    padding: 24px;
+    min-height: 75vh;
+}
+
+h1, h2, h3 {
+    color: black;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.4rem;
+}
+
+h3 {
+    font-size: 1.15rem;
+}
+
+.section-card, .projet, .skill-box {
+    background-color: white;
+    color: #222222;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.section-card {
+    margin-bottom: 20px;
+}
+
+/* Présentation */
+.presentation {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Ma photo */
+.photo {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+/* Boutons */
+.btn-primary {
+    background-color: black;
+    color: white;
+    border-color: black;
+}
+
+.btn-primary:hover {
+    background-color: #333333;
+    border-color: #333333;
+}
+
+main a:not(.btn) {
+    color: black;
+}
+
+/* Formulaire */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 600px;
+}
+
+form button {
+    align-self: flex-end;
+}
+
+/* Pied de page */
+footer {
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Mode sombre */
+.sombre {
+    background-color: #121212;
+    color: white;
+}
+
+.sombre .section-card,
+.sombre .skill-box,
+.sombre .projet {
+    background-color: #252525;
+    color: white;
+    border-color: gray;
+}
+
+.sombre h1,
+.sombre h2,
+.sombre h3 {
+    color: white;
+}
+
+/* Boutons en mode sombre */
+.sombre .btn-primary {
+    background-color: black;
+    color: white;
+    border-color: gray;
+}
+
+.sombre .btn-primary:hover {
+    background-color: #333333;
+    color: white;
+}
+
+.sombre main a:not(.btn) {
+    color: white;
+}
+
+/* Tableau en mode sombre */
+.sombre th,
+.sombre td {
+    background-color: #252525;
+    color: white;
+    border-color: gray;
+}
+
+/* Formulaire en mode sombre */
+.sombre input,
+.sombre textarea,
+.sombre select {
+    background-color: #252525;
+    color: white;
+    border-color: gray;
+}
+
+/* Adaptation sur téléphone */
+@media (max-width: 767px) {
+    .navbar-portfolio {
+        flex-wrap: wrap;
+    }
+
+    .presentation {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    main.container {
+        padding: 16px;
+    }
+}
+
