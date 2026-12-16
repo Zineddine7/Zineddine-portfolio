@@ -31,10 +31,6 @@ header, footer {
     gap: 15px;
 }
 
-#theme {
-    margin-left: 15px;
-}
-
 /* Contenu principal */
 main.container {
     max-width: 960px;
@@ -128,59 +124,6 @@ footer p {
     margin: 0;
 }
 
-/* Mode sombre */
-.sombre {
-    background-color: #121212;
-    color: white;
-}
-
-.sombre .section-card,
-.sombre .skill-box,
-.sombre .projet {
-    background-color: #252525;
-    color: white;
-    border-color: gray;
-}
-
-.sombre h1,
-.sombre h2,
-.sombre h3 {
-    color: white;
-}
-
-/* Boutons en mode sombre */
-.sombre .btn-primary {
-    background-color: black;
-    color: white;
-    border-color: gray;
-}
-
-.sombre .btn-primary:hover {
-    background-color: #333333;
-    color: white;
-}
-
-.sombre main a:not(.btn) {
-    color: white;
-}
-
-/* Tableau en mode sombre */
-.sombre th,
-.sombre td {
-    background-color: #252525;
-    color: white;
-    border-color: gray;
-}
-
-/* Formulaire en mode sombre */
-.sombre input,
-.sombre textarea,
-.sombre select {
-    background-color: #252525;
-    color: white;
-    border-color: gray;
-}
-
 /* Adaptation sur téléphone */
 @media (max-width: 767px) {
     .navbar-portfolio {
@@ -196,4 +139,3 @@ footer p {
         padding: 16px;
     }
 }
-
