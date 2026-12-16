@@ -1,3 +1,6 @@
+/* Importation de la police Dancing Script */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&display=swap');
+
 * {
     box-sizing: border-box;
 }
@@ -7,11 +10,11 @@ body {
     font-family: Arial, sans-serif;
     line-height: 1.5;
     color: #222222;
-    background-color: #f2f2f2;
+    background-color: #fff5f5;
 }
 
 header, footer {
-    background-color: black;
+    background-color: #b91c1c;
     color: white;
     padding: 16px;
 }
@@ -31,6 +34,18 @@ header, footer {
     gap: 15px;
 }
 
+.navbar-brand {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2rem;
+    color: white;
+}
+
+.navbar-nav a {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.5rem;
+    color: white;
+}
+
 /* Contenu principal */
 main.container {
     max-width: 960px;
@@ -39,25 +54,27 @@ main.container {
 }
 
 h1, h2, h3 {
-    color: black;
+    color: #b91c1c;
+    font-family: 'Dancing Script', cursive;
+    font-weight: 700;
 }
 
 h1 {
-    font-size: 2rem;
+    font-size: 3rem;
 }
 
 h2 {
-    font-size: 1.4rem;
+    font-size: 2.2rem;
 }
 
 h3 {
-    font-size: 1.15rem;
+    font-size: 1.8rem;
 }
 
 .section-card, .projet, .skill-box {
     background-color: white;
     color: #222222;
-    border: 1px solid #cccccc;
+    border: 1px solid #f5c2c2;
     border-radius: 8px;
     padding: 20px;
 }
@@ -85,22 +102,23 @@ img {
     border-radius: 50%;
     object-fit: cover;
     flex-shrink: 0;
+    border: 3px solid #b91c1c;
 }
 
 /* Boutons */
 .btn-primary {
-    background-color: black;
+    background-color: #b91c1c;
     color: white;
-    border-color: black;
+    border-color: #b91c1c;
 }
 
 .btn-primary:hover {
-    background-color: #333333;
-    border-color: #333333;
+    background-color: #7f1d1d;
+    border-color: #7f1d1d;
 }
 
 main a:not(.btn) {
-    color: black;
+    color: #b91c1c;
 }
 
 /* Formulaire */
@@ -118,6 +136,8 @@ form button {
 /* Pied de page */
 footer {
     text-align: center;
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.5rem;
 }
 
 footer p {
